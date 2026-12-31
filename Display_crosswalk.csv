@@ -1,0 +1,12 @@
+display,topic,archived_file,result_files
+Table 1,Selected fiscal years,tables/Table_1.csv,02_annual.csv
+Table 2,Real funding decomposition,tables/Table_2.csv,32_real_funding_decomposition.csv
+Figure 1,Funded projects and dollars,figures/manuscript/Figure_1.png,02_annual.csv
+Figure 2,New awards by month,figures/manuscript/Figure_2.png,09_monthly_starts.csv;10_windows.csv
+Figure 3,Continuations and paired timing,figures/manuscript/Figure_3.png,02_annual.csv;15_notice_dates.csv;16_paired.csv
+Figure 4,Budget start window,figures/manuscript/Figure_4.png,25_budget_windows.csv
+Figure 5,Portfolio turnover,figures/manuscript/Figure_5.png,11_flows.csv
+Figure 6,Workforce and balances,figures/manuscript/Figure_6.png,12_termination_match.csv;13_termination_months.csv;22_workforce.csv
+Figure 7,Informatics title screen,figures/manuscript/Figure_7.png,01_title_review.csv;05_title_trends.csv;26_NLM_call.csv;27_NLM_summary.csv
+Additional analysis,Fixed 290-project cohort,results/33_fixed_cohort_30day.csv,33_fixed_cohort_30day.csv;35_fixed_cohort_thresholds.csv;36_fixed_cohort_records.csv
+Additional analysis,Historic same-month pairs,results/34_same_month_pairs.csv,34_same_month_pairs.csv;37_original_pair_check.csv

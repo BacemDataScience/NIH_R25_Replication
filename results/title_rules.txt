@@ -1,0 +1,3 @@
+narrow = bio[- ]?informatic|computational biolog
+focus = bio[- ]?informatic|computational biolog|computational genom|biomedical data scien|biological data scien|biomedical informatics|genomic data scien|biocomputing
+broad = bio[- ]?informatic|computational biolog|computational genom|data scien|[ -]omics|genomic|transcriptom|proteom|biomedical informatics|biocomputing|machine learning|artificial intelligence

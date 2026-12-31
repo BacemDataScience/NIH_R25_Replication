@@ -1,0 +1,29 @@
+{
+  "title": "Beyond Annual Budgets: Real Funding and Continuation Timing in NIH Research Education (R25) — Replication Data and R Code",
+  "creators": [
+    {
+      "name": "Ouerghi, Ghazoua"
+    },
+    {
+      "name": "Ben Amara, Dhekra"
+    },
+    {
+      "name": "Saada, Bacem"
+    }
+  ],
+  "description": "<p>Frozen NIH RePORTER FY2014–2026 data (retrieved December 16, 2026), R analysis and plotting code, numerical results, policy evidence and archived federal source excerpt. The study covers 10,422 R25 actions after exclusions and includes a fixed-month cohort of 290 continuing projects. The release reproduces all seven manuscript figures and both tables. The data describe administrative timing and funding; the design does not estimate policy causes or cash-flow losses. Ghazoua Ouerghi and Dhekra Ben Amara share first authorship. Original R code is covered by MIT; third-party source data retain their respective terms. See DATA_RIGHTS.md.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "NIH RePORTER",
+    "R25",
+    "public finance",
+    "research education",
+    "grant administration",
+    "budget execution",
+    "R",
+    "reproducible research"
+  ]
+}

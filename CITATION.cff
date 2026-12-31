@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these data and R scripts, please cite the archived version."
+title: "Beyond Annual Budgets: Real Funding and Continuation Timing in NIH Research Education (R25) — Replication Data and R Code"
+type: software
+authors:
+  - family-names: Ouerghi
+    given-names: Ghazoua
+  - family-names: Ben Amara
+    given-names: Dhekra
+  - family-names: Saada
+    given-names: Bacem
+version: "1.0.0"
+abstract: "Frozen FY2014–2026 NIH R25 analysis data, code, output tables and figures, including the fixed-month continuation cohort."
+keywords:
+  - NIH RePORTER
+  - public finance
+  - research education
+  - budget execution
+  - R
+license: MIT

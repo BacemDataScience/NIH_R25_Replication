@@ -1,0 +1,10 @@
+reproduction/
+Verification/
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+.git/
+.DS_Store
+Thumbs.db
+NIH_R25_Release_*/

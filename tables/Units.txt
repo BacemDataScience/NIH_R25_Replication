@@ -1,0 +1,7 @@
+Table 1. Dollar amounts use the units in the row labels.
+Adjusted funding and both per-project measures use September 2026 dollars.
+The other amounts are nominal. Late notices are a percentage of continuations.
+Late award dollars cover the full budget period of each late notice.
+Table 2. All values are millions of September 2026 dollars per year.
+Columns split changes in real funding into count and amount components.
+Tables use rounded values. See results 02 and 32 for unrounded values.

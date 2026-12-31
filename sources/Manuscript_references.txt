@@ -1,0 +1,81 @@
+Behn, Robert D. 2003. “Why Measure Performance? Different Purposes Require Different Measures.” Public Administration Review 63 (5): 586–606. doi:10.1111/1540-6210.00322.
+
+Boin, Arjen, and Martin Lodge. 2016. “Designing Resilient Institutions for Transboundary Crisis Management: A Time for Public Administration.” Public Administration 94 (2): 289–98. doi:10.1111/padm.12264.
+
+Bowen, Glenn A. 2009. “Document Analysis as a Qualitative Research Method.” Qualitative Research Journal 9 (2): 27–40. doi:10.3316/QRJ0902027.
+
+Bozeman, Barry. 1993. “A Theory of Government ‘Red Tape.’” Journal of Public Administration Research and Theory 3 (3): 273–304. doi:10.1093/oxfordjournals.jpart.a037171.
+
+Brown, Trevor L., Matthew Potoski, and David M. Van Slyke. 2006. “Managing Public Service Contracts: Aligning Values, Institutions, and Markets.” Public Administration Review 66 (3): 323–31. doi:10.1111/j.1540-6210.2006.00590.x.
+
+Bureau of Labor Statistics. 2026. Consumer Price Index for All Urban Consumers, All Items in U.S. City Average. CPIAUCNS, monthly, unadjusted. Federal Reserve Bank of St. Louis. September observations, 2014–2026. https://fred.stlouisfed.org/series/CPIAUCNS
+
+Congressional Research Service. 2026. NIH Grants Policy Under the Second Trump Administration. IF13131. Updated April 17. https://www.everycrsreport.com/reports/IF13131.html
+
+Department of Health and Human Services (HHS). 2025. “HHS Announces Transformation to Make America Healthy Again.” March 27. https://www.hhs.gov/press-room/hhs-restructuring-doge.html
+
+Department of Health and Human Services (HHS). 2026. HHS Grants Terminated. Tracking Accountability in Government Grants System, December 4, 53–57. https://taggs.hhs.gov/content/Data/HHS_Grants_Terminated.pdf
+
+Froelich, Karen A. 1999. “Diversification of Revenue Strategies: Evolving Resource Dependence in Nonprofit Organizations.” Nonprofit and Voluntary Sector Quarterly 28 (3): 246–68. doi:10.1177/0899764099283002.
+
+Government Accountability Office (GAO). 2017. Budget Issues: Budget Uncertainty and Disruptions Affect Timing of Agency Spending. GAO-17-807T. https://www.gao.gov/products/gao-17-807t
+
+Government Accountability Office (GAO). 2023. Grants Management: Observations on Challenges with Access, Use, and Oversight. GAO-23-106797. https://www.gao.gov/products/gao-23-106797.
+
+Government Accountability Office (GAO). 2025. Department of Health and Human Services—National Institutes of Health—Application of Impoundment Control Act to Availability of Funds for Grants. Decision B-337203, August 5. https://www.gao.gov/products/b-337203
+
+Government Accountability Office (GAO). 2026a. Federal Agency Workforce Changes: Update for January to June 2025. GAO-26-108719, February 24, table 43. https://www.gao.gov/products/gao-26-108719
+
+Government Accountability Office (GAO). 2026b. Federal Agency Workforce Changes: Update for July 2025 to January 2026. GAO-26-108583, June 17, table 37. https://www.gao.gov/products/gao-26-108583
+
+Government Accountability Office (GAO). 2026c. Grants Management: HHS’s New Review Process Increased Payment Time Frames and Created Challenges for Grantees. GAO-27-108410, November 20. https://www.gao.gov/products/gao-27-108410.
+
+Halling, Aske, and Martin Baekgaard. 2024. “Administrative Burden in Citizen–State Interactions: A Systematic Literature Review.” Journal of Public Administration Research and Theory 34 (2): 180–95. doi:10.1093/jopart/muad023.
+
+Hood, Christopher. 2006. “Gaming in Targetworld: The Targets Approach to Managing British Public Services.” Public Administration Review 66 (4): 515–21. doi:10.1111/j.1540-6210.2006.00612.x.
+
+Kiang, Mathew V., and Alexander C. Tsai. 2026. “Flagged Vocabulary and Delays in NIH Grant Continuations.” JAMA Health Forum 7 (12): e264578. doi:10.1001/jamahealthforum.2026.4578.
+
+Kitagawa, Evelyn M. 1955. “Components of a Difference Between Two Rates.” Journal of the American Statistical Association 50 (272): 1168–94. doi:10.1080/01621459.1955.10501299.
+
+Liebman, Jeffrey B., and Neale Mahoney. 2017. “Do Expiring Budgets Lead to Wasteful Year-End Spending? Evidence from Federal Procurement.” American Economic Review 107 (11): 3510–49. doi:10.1257/aer.20131296.
+
+Liu, Michael, Kushal T. Kadakia, Vishal R. Patel, and Harlan M. Krumholz. 2025. “Characterization of Research Grant Terminations at the National Institutes of Health.” JAMA 334 (6): 534–36. doi:10.1001/jama.2025.7707.
+
+Moynihan, Donald, Pamela Herd, and Hope Harvey. 2015. “Administrative Burden: Learning, Psychological, and Compliance Costs in Citizen-State Interactions.” Journal of Public Administration Research and Theory 25 (1): 43–69. doi:10.1093/jopart/muu009.
+
+National Institutes of Health (NIH). 2025. “Information for the NIH Extramural Community During the Lapse of Federal Government Funding.” NOT-OD-26-004. October 1. https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-004.html
+
+National Institutes of Health (NIH). 2026a. RePORTER Project API. Version 2. NIH R25 and UE5 project extracts, FY2014–2026. Accessed December 16, 2026. https://api.reporter.nih.gov/
+
+National Institutes of Health (NIH). 2026b. “Information for the NIH Extramural Community During the Lapse of Federal Government Funding.” NOT-OD-26-036. February 2. https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-036.html
+
+National Institutes of Health (NIH). 2026c. “Recent NIH Multi-Year Funding Trends and a New RePORTER Feature to Enhance Transparency.” NIH Funding Blog, December 2. https://grants.nih.gov/news-events/nih-extramural-nexus-news/2026/12/recent-nih-multi-year-funding-trends-and-a-new-reporter-feature-to-enhance-transparency
+
+National Institutes of Health (NIH). 2026d. “From Scientific Learners to Leaders: Three New Parent Research Education Funding Opportunities, with Perspectives from NIH Institutes, Centers, and Offices.” September 21. https://grants.nih.gov/news-events/nih-extramural-nexus-news/2026/09/from-scientific-learners-to-leaders-three-new-parent-research-education-funding-opportunities-with-perspectives-from-nih-institutes-centers-and-offices
+
+National Institutes of Health (NIH). 2026e. NIH Grants Policy Statement. March. Section 7.9, “Allowability of Costs/Activities.” https://grants.nih.gov/grants/policy/nihgps/HTML5/section_7/7.9_allowability_of_costs_activities.htm
+
+National Institutes of Health (NIH). n.d.-a. “Education Projects (R25).” Activity codes. Accessed December 16, 2026. https://grants.nih.gov/funding/activity-codes/R25
+
+National Institutes of Health (NIH). n.d.-b. “Legislative Chronology.” NIH Almanac. Entries for March 6 and March 27, 2020. Accessed December 16, 2026. https://www.nih.gov/about-nih/nih-almanac/legislative-chronology
+
+National Library of Medicine. 2022. “Short-Term Research Education Experiences to Attract Talented Students to Biomedical Informatics/Data Science Careers and Enhance Diversity (R25 Clinical Trial Not Allowed).” RFA-LM-22-001. March 14. https://grants.nih.gov/grants/guide/rfa-files/RFA-LM-22-001.html
+
+Organisation for Economic Co-operation and Development (OECD). 2015. Recommendation of the Council on Budgetary Governance. OECD/LEGAL/0410. https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0410
+
+Pandey, Sanjay K., and Patrick G. Scott. 2002. “Red Tape: A Review and Assessment of Concepts and Measures.” Journal of Public Administration Research and Theory 12 (4): 553–80. doi:10.1093/oxfordjournals.jpart.a003547.
+
+Peeters, Rik. 2020. “The Political Economy of Administrative Burdens: A Theoretical Framework for Analyzing the Organizational Origins of Administrative Burdens.” Administration & Society 52 (4): 566–92. doi:10.1177/0095399719854367.
+
+Tham, Wei Yang, Joseph Staudt, Elisabeth Ruth Perlman, and Stephanie D. Cheng. 2024. Scientific Talent Leaks Out of Funding Gaps. Center for Economic Studies Working Paper CES-24-08. U.S. Census Bureau. https://www.census.gov/library/working-papers/2024/adrm/CES-WP-24-08.html
+
+Tham, Wei Yang. 2023. “Science, Interrupted: Funding Delays Reduce Research Activity but Having More Grants Helps.” PLOS ONE 18 (4): e0280576. doi:10.1371/journal.pone.0280576.
+
+Van Slyke, David M. 2007. “Agents or Stewards: Using Theory to Understand the Government-Nonprofit Social Service Contracting Relationship.” Journal of Public Administration Research and Theory 17 (2): 157–87. doi:10.1093/jopart/mul012.
+
+White House. 2025. “Hiring Freeze.” Presidential memorandum, January 20. https://www.whitehouse.gov/presidential-actions/2025/01/hiring-freeze/
+
+World Health Organization. 2020. “Listings of WHO’s response to COVID-19.” Timeline entry for March 11. https://www.who.int/news/item/29-06-2020-covidtimeline
+
+Wu, Xun, M. Ramesh, and Michael Howlett. 2015. “Policy Capacity: A Conceptual Framework for Understanding Policy Competences and Capabilities.” Policy and Society 34 (3–4): 165–71. doi:10.1016/j.polsoc.2015.09.001.
